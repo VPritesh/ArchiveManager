@@ -1,0 +1,11 @@
+{
+  "Finance_Production": {
+    "sourcePath": "C:\\Data\\Finance",
+    "destinationPath": "D:\\Archive\\Finance",
+    "excludedDirs": ["C:\\Data\\Finance\\Temp"],
+    "reportPath": "D:\\ArchiveManager\\Logs\\Finance\\Reports",
+    "DaysOld": 30,
+    "VerifyWithChecksum": true,
+    "MaxThreads": 8
+  }
+}
